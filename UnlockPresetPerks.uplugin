@@ -1,0 +1,33 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.1.0",
+	"FriendlyName": "Unlock Preset Perks",
+	"Description": "Unlock Preset Perks for same types weapons",
+	"Category": "Modding",
+	"CreatedBy": "Mage",
+	"CreatedByURL": "https://modworkshop.net/user/_mage_",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Plugins": [
+		{
+			"Name": "PDML",
+			"Enabled": true,
+			"SemVersion": "EA_0.1.6"
+		}
+	],
+	"ModAuthors": [
+		"_Mage_"
+	],
+	"ModPageURL": "https://modworkshop.net/mod/60156?tab=description",
+	"EnabledByDefault": true,
+	"SemVersion": "1.1.0",
+	"ModEnvironment": "Client",
+	"ModLoaderVersion": "EA_0.1.6",
+	"RequiredOnRemote": false
+}
