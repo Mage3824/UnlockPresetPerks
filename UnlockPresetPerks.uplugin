@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 1,
-	"VersionName": "1.1.0",
+	"VersionName": "1.2.0",
 	"FriendlyName": "Unlock Preset Perks",
 	"Description": "Unlock Preset Perks for same types weapons",
 	"Category": "Modding",
@@ -26,7 +26,7 @@
 	],
 	"ModPageURL": "https://modworkshop.net/mod/60156?tab=description",
 	"EnabledByDefault": true,
-	"SemVersion": "1.1.0",
+	"SemVersion": "1.2.0",
 	"ModEnvironment": "Client",
 	"ModLoaderVersion": "EA_0.1.6",
 	"RequiredOnRemote": false
